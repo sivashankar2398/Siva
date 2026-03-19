@@ -1,0 +1,96 @@
+{
+ {
+  "Sangam Bank Of India":{
+                          "Date":06,
+                          "Month":"janurart",
+                          "Year":2026
+                         },
+                         {
+                          "BranchName":"Villupuram"
+                         }
+ }
+
+ {
+  "CustomerType":{
+                  "Teacher":false,
+                  "Student":true,
+                  "Minor":false
+                  }
+ }
+ 
+ {
+  "Name":{
+          "mr":true,
+          "ms":false,
+          "mrs":false
+         },
+         {
+          "FullName":Sivashankar.a
+         }
+ }
+
+ {
+  "DOB":[
+         {
+          "Date":07,
+          "Month":"Janurary",
+          "Year":2026
+        }
+       ]
+ }
+
+ {
+  "Gender":{
+            "Male":true,
+            "Female":false,
+            "Transgender":false
+            }
+ }
+
+ {
+  "Nationality":"Indian"
+ }
+
+ {
+  "MotherName":{
+                "FullName":"Meera"
+               }
+ }
+
+ {
+  "Marital Status":[
+                    {
+                     "Married":false,
+                     "Unmarried":true,
+                     "Others":false
+                    }
+                   ]
+ }
+
+ {
+  "ProofDetails":[
+                  {
+                   "Aadhar Number":763485994663
+                  },
+                  {
+                   "Pan Number":"COBPA2133H"
+                  }
+                 ]
+ }
+
+ {
+  "Mobile Number":900263464
+ }
+ 
+ {
+  "Email":"lovelysiva1918@gmail.com
+ }
+
+ {
+  "Signature of Applicant":""
+ }
+
+}
+
+
+                  
